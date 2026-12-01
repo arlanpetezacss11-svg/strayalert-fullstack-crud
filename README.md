@@ -2,12 +2,20 @@
 
 A full-stack CRUD web application for managing pets in a veterinary clinic system.
 
+## Live URL
+https://strayalert-client.vercel.app
+
 ## Tech Stack
 
 - **Frontend:** React (Vite)
 - **Backend:** Node.js + Express
-- **Database:** MySQL (local) / PostgreSQL (Supabase for hosting)
+- **Database:** PostgreSQL (Supabase)
 - **Hosting:** Vercel
+
+## Team & Roles
+Noel/Arlan- **Frontend Developer:** Built React components, routing, and UI
+Noel/Arlan- **Backend Developer:** Built Express API, database queries, and validation
+Noel/Arlan- **Database Developer:** Designed schema, migrated MySQL to PostgreSQL, added sample data
 
 ## Features
 
@@ -18,7 +26,8 @@ A full-stack CRUD web application for managing pets in a veterinary clinic syste
 - Edit existing pets
 - Delete pets with confirmation
 - Dropdown selection for owners
-- Responsive design
+- Responsive design (mobile-friendly)
+- Error handling and loading states
 
 ## Database Schema
 
@@ -68,10 +77,7 @@ npm install
 
 3. **Create .env file:**
 ```env
-DB_HOST=localhost
-DB_USER=root
-DB_PASSWORD=your_password
-DB_NAME=strayalert
+DATABASE_URL=postgresql://postgres:[YOUR-PASSWORD]@aws-0-ap-southeast-1.pooler.supabase.com:6543/postgres
 CLIENT_URL=http://localhost:5173
 ```
 
@@ -94,7 +100,12 @@ cd client
 npm install
 ```
 
-3. **Start the development server:**
+3. **Create .env file:**
+```env
+VITE_API_URL=http://localhost:3000
+```
+
+4. **Start the development server:**
 ```bash
 npm run dev
 ```
@@ -175,6 +186,35 @@ export const pool = new pg.Pool({
    - Add `CLIENT_URL` (your client URL)
    - Redeploy server
 
+## Environment Variables
+
+### Server (.env)
+```env
+DATABASE_URL=postgresql://postgres:[YOUR-PASSWORD]@aws-0-ap-southeast-1.pooler.supabase.com:6543/postgres
+CLIENT_URL=http://localhost:5173
+```
+
+### Client (.env)
+```env
+VITE_API_URL=http://localhost:3000
+```
+
+For production:
+```env
+VITE_API_URL=https://strayalert-api.vercel.app
+```
+
+## Screenshots
+
+### Desktop View
+![Desktop View](screenshot/desktop-view.png)
+
+### Mobile View
+![Mobile View](screenshot/mobile-view.png.jpg)
+
+### Add Pet Form
+![Add Pet Form](screenshot/add-pet-form.png)
+
 ## Changes from the Database Project
 
 - Added API layer (Express) for CRUD operations
@@ -182,6 +222,7 @@ export const pool = new pg.Pool({
 - Built React frontend with search, validation, and error handling
 - Added Row Level Security (RLS) to lock Supabase tables from public API
 - All business logic moved from database triggers to Express routes
+- Changed from local MySQL to cloud-based Supabase PostgreSQL
 
 ## Validation Rules
 
@@ -202,3 +243,7 @@ Test all CRUD operations before deploying:
 6. Edit existing pet
 7. Delete pet with confirmation
 8. Test validation on all forms
+
+## License
+
+MIT License
