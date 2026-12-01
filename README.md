@@ -13,9 +13,9 @@ https://strayalert-client.vercel.app
 - **Hosting:** Vercel
 
 ## Team & Roles
-Noel/Arlan- **Frontend Developer:** Built React components, routing, and UI
-Noel/Arlan- **Backend Developer:** Built Express API, database queries, and validation
-Noel/Arlan- **Database Developer:** Designed schema, migrated MySQL to PostgreSQL, added sample data
+- **Frontend Developer (Noel/Arlan):** Built React components, routing, and UI
+- **Backend Developer (Noel/Arlan):** Built Express API, database queries, and validation
+- **Database Developer (Noel/Arlan):** Designed schema, migrated MySQL to PostgreSQL, added sample data
 
 ## Features
 
@@ -207,13 +207,13 @@ VITE_API_URL=https://strayalert-api.vercel.app
 ## Screenshots
 
 ### Desktop View
-![Desktop View](screenshot/desktop-view.png)
+![Desktop View](screenshots/desktop-view.png)
 
 ### Mobile View
-![Mobile View](screenshot/mobile-view.png.jpg)
+![Mobile View](screenshots/mobile-view.png)
 
 ### Add Pet Form
-![Add Pet Form](screenshot/add-pet-form.png)
+![Add Pet Form](screenshots/add-pet-form.png)
 
 ## Changes from the Database Project
 
